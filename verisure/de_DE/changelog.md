@@ -11,6 +11,16 @@ pluginId: verisure
 
 **Hinweis**: Wenn ein Update hier nicht aufgeführt ist, bedeutet dies, dass es sich lediglich um geringfügige Änderungen handelt, wie z. B. Anpassungen in der Dokumentation oder die Behebung kleinerer Fehler.
 
+# 2026-12-05 [+]
+
+Neuheiten:
+
+- Mögliche Protokollierung der Befehle „infos“ (state, enable und networkstate)
+- Anzeige der Netzqualität in %
+
+Korrekturen:
+- JS-Fehler, wenn „arm_ext“ und „networkstate“ null sind
+
 # 2026-08-11 [+]
 
 Neuheiten:

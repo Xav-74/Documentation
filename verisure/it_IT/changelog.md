@@ -11,6 +11,16 @@ pluginId: verisure
 
 **Nota**: se un aggiornamento non è elencato qui, significa che comporta solo modifiche minori, come aggiornamenti alla documentazione o correzioni di bug minori.
 
+# 2026-12-05 [+]
+
+Novità:
+
+- Possibili cronologie dei comandi di informazione (state, enable e networkstate)
+- Visualizzazione della qualità della rete in %
+
+Correzioni:
+- Errore JS se arm_ext e networkstate sono nulli
+
 # 2026-08-11 [+]
 
 Novità:
