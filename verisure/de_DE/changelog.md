@@ -15,7 +15,7 @@ pluginId: verisure
 
 Neuheiten:
 
-- Mögliche Protokollierung der Befehle „infos“ (state, enable und networkstate)
+- Mögliche Protokollierung der Info-Befehle (state, enable und networkstate)
 - Anzeige der Netzqualität in %
 
 Korrekturen:

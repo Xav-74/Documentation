@@ -15,7 +15,7 @@ pluginId: verisure
 
 Novedades:
 
-- Posibles registros históricos de los comandos de información (state, enable y networkstate)
+- Posibilidad de registrar el historial de los comandos de información (state, enable y networkstate)
 - Visualización de la calidad de la red en %
 
 Correcciones:
