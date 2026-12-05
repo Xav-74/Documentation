@@ -15,7 +15,7 @@ pluginId: verisure
 
 Novità:
 
-- Possibili cronologie dei comandi di informazione (state, enable e networkstate)
+- Possibilità di registrazione cronologica dei comandi informativi (state, enable e networkstate)
 - Visualizzazione della qualità della rete in %
 
 Correzioni:
