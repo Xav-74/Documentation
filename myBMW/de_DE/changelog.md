@@ -12,6 +12,23 @@ pluginId: myBMW
 **Hinweis**: Wenn ein Update hier nicht aufgeführt ist, bedeutet dies, dass es sich lediglich um geringfügige Änderungen handelt, wie z. B. Anpassungen in der Dokumentation oder die Behebung kleinerer Fehler.
 
 
+# 2026-12-05 [~]
+
+Neuheiten:
+ - Neues Design des Widgets
+ - Neues Design des Bedienfelds
+ - Anzeigen für Öl, Bremsen, Reifen, Scheibenwaschanlage und Fahrzeugstatus, die durch die „Check Control“-Meldungen von BMW gesteuert werden: orange oder rot je nach Schweregrad, Rückkehr zu Grau, sobald die Meldung verschwindet, Details zu den Meldungen beim Darüberfahren mit der Maus
+ - Check Control-Meldungen auf Französisch (ca. 400 erfasste Bezeichnungen)
+ - Rückmeldung zur Wartungsliste (Services), erneut bereitgestellt von BMW
+ - Automatische Aktualisierung des BMW CarData-Containers bei der ersten Aktualisierung nach einem Plugin-Update: Es ist nicht mehr erforderlich, ihn zu löschen oder sich erneut anzumelden
+ - Die Option „Farbe der Tür-/Fenster-Symbole“ wurde entfernt; die Farbe richtet sich nun nach dem Design.
+
+Korrekturen:
+ - Die Diagramme des Panels wurden in den neueren Versionen von Jeedom nicht mehr angezeigt (JS-Fehler „Highcharts.chart is not a constructor“)
+ - Die Anzeigen blieben orange oder rot, nachdem die Meldung verschwunden war
+ - Anstelle des Containers könnte eine Fehlermeldung von BMW gespeichert worden sein, die die Aktualisierung der Daten blockiert
+
+
 # 2026-10-20 [+]
 
 Korrekturen:

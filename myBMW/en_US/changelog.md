@@ -12,6 +12,23 @@ pluginId: myBMW
 **Note**: If an update is not listed here, it is because it contains only minor changes of the type documentation updates or minor bug fixes.
 
 
+# 2026-12-05 [~]
+
+What's New:
+ - New widget design
+ - New panel design
+ - Oil, brake, tire, windshield washer, and vehicle status indicators powered by BMW's Check Control messages: orange or red depending on severity, return to gray when the message disappears, message details when hovering over
+ - Check Control messages in French (approximately 400 identifiers identified)
+ - Return of the maintenance schedule (Services), once again provided by BMW
+ - The BMW CarData container is automatically updated the first time the page is refreshed after a plugin update: you no longer need to delete it or re-authenticate
+ - Removed the "Port/Window Icon Color" option; the color now follows the theme
+
+Corrections:
+ - The panel charts were no longer displaying in recent versions of Jeedom (JS error: “Highcharts.chart is not a constructor”)
+ - The indicator lights remained orange or red after the message disappeared
+ - A BMW error response could be logged instead of the container and prevent data from being updated
+
+
 # 2026-10-20 [+]
 
 Corrections:
