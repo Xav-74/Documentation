@@ -15,7 +15,7 @@ pluginId: verisure
 
 Nouveautés :
 
-- Historisation possibles des commandes infos (state, enable et networkstate)
+- Historisation possible des commandes infos (state, enable et networkstate)
 - Affichage de la qualité du réseau en %
 
 Corrections :
