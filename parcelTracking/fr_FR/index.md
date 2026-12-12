@@ -7,9 +7,11 @@ pluginId: parcelTracking
 
 # Présentation
 
-Ce plugin vous permet de suivre vos colis en provenance des principaux transporteurs français et internationaux (La Poste, Mondial Relay, Relais Colis, Colis Privé, Aliexpress, Shein, Amazon, eBay, FedEx, UPS, ...) via l'API de [**17Track**](https://www.17track.net/en).
+Ce plugin vous permet de suivre vos colis en provenance des principaux transporteurs français et internationaux (La Poste, Mondial Relay, Relais Colis, Colis Privé, Aliexpress, Shein, Amazon, eBay, FedEx, UPS, ...) via votre compte [**17Track**](https://www.17track.net/).
 
-Le plan gratuit de 17Track propose le suivi de 100 colis par mois (remise à 0 le 1er jour du mois). Si vous le souhaitez, vous pouvez prendre un plan supérieur payant.
+Le compte gratuit 17Track permet de suivre jusqu'à **40 colis en même temps**, sans quota mensuel : chaque colis archivé libère une place. Le plugin archive automatiquement les colis 15 jours après leur livraison.
+
+Certains transporteurs (Mondial Relay, Colis Privé, ...) demandent un **code postal** pour fournir le suivi, ce que le compte 17Track ne permet pas de transmettre. Pour ces transporteurs, le plugin peut utiliser en complément l'API de [**Ship24**](https://www.ship24.com) (optionnelle, offre gratuite de 10 colis par mois).
 
 > **Tip**
 >
@@ -22,40 +24,56 @@ Le plugin s'installe comme n'importe quel autre plugin sur Jeedom, via le Market
 
 # Configuration
 
-1. Une fois installé et activé, sur la page de configuration, vous devez indiquer Clé API 17Track
-2. Rendez-vous sur le site [www.17track.net](https://user.17track.net/en)
-3. Cliquez sur **No account** et créez un compte **Développeur**, ou se connecter avec vos identifiants existants
-4. Une fois sur votre dashboard, allez dans le menu **Settings** et copiez la clé API
-5. Collez la clé API dans la configuration du plugin
+## Paramètres 17track
 
-    ![Dashboard 17Track](../images/dashboard_17Track.png)
+1. Créez un compte gratuit sur [www.17track.net](https://www.17track.net/), ou utilisez votre compte existant
+2. Sur la page de configuration du plugin, renseignez l'**email** et le **mot de passe** de votre compte 17Track
+3. Cliquez sur le bouton **Vérifier** : le plugin teste la connexion et affiche le nombre de colis suivis en cours sur votre compte (40 au maximum)
+4. La **liste des transporteurs** provient directement de 17Track. Elle est mise à jour chaque jour lors du cron journalier, et vous pouvez l'actualiser à tout moment avec le bouton dédié
 
-6. Complétez également la partie Webhook comme ceci : ("jeedom-host" est l'adresse externe de votre box)
+## Paramètres Ship24 (optionnel)
 
-    ![Webhook 17Track](../images/webhook_17Track.png)
+Ship24 n'est utilisé que pour les transporteurs demandant un code postal (Mondial Relay, Colis Privé, ...). Tous les autres colis restent suivis via 17Track.
 
-7. Vous pouvez consulter le nombre de suivi restant sur votre quota en cliquant sur le bouton **Vérifier**
-8. Sélectionnez la langue utilisée pour les retours API. Attention, si vous choisissez une langue autre que par défaut, cela décomptera 2 suivis par colis sur votre quota
-9. Vous pouvez mettre à jour la liste des transporteurs et la liste des paramètres additionnels. Par défaut elles seront mises à jour chaque jour lors du cron journalier.
-10. Renseignez les paramètres optionnels du plugin :
-    - Objet parent par défaut ==> Ajout automatique de l'objet spécifié lors de la création de nouveaux suivis
-    - Durée de conservation de l'équipement après livraison (en jours) ==> Suppression automatique de l'équipement X jours après sa livraison
-11. Renseignez les paramètres de notifications si vous souhaitez être informés à chaque changement de statut
-    - Les 2 premières lignes concernent l'envoi des notifications via une commande action de type message
+1. Créez un compte gratuit sur [www.ship24.com](https://www.ship24.com) et activez l'offre gratuite de l'onglet **Tracking API** (10 colis par mois, API incluse)
+2. Copiez votre clé API depuis votre [tableau de bord Ship24](https://dashboard.ship24.com/) et collez-la dans la configuration du plugin
+3. Cliquez sur le bouton **Vérifier** : le plugin teste la clé et affiche le nombre de colis Ship24 utilisés ce mois-ci
+4. La **liste des transporteurs Ship24** est chargée automatiquement à la sauvegarde de la configuration, puis mise à jour chaque jour. Le plugin y associe automatiquement les transporteurs 17Track. Vous pouvez l'actualiser à tout moment avec le bouton dédié
 
-      Option : vous pouvez personnaliser le message en utilisant les tags suivants : `#name#`, `#trackingId#`, `#carrier#`, `#status#`, `#lastState#`, `#date#` et `#time#`
+> **Tip**
+>
+> Seule la création d'un suivi consomme le quota Ship24 : les rafraîchissements suivants sont gratuits. Lorsque le quota du mois est atteint, les nouveaux colis sont automatiquement suivis via 17Track (sans code postal, le suivi risque alors d'être incomplet).
 
-      Vous pouvez tester le bon fonctionnement avec l'envoi d'une notification de test
-    - Les 2 dernières lignes concernent l'envoi des notifications via un scénario
+## Paramètres optionnels du plugin
 
-      Vous pouvez utiliser les tags suivants : `#name#`, `#object#`, `#trackingId#`, `#carrier#`, `#status#`, `#lastState#`, `#date#` et `#time#`
+- **Objet parent par défaut** : ajout automatique de l'objet spécifié lors de la création de nouveaux colis
+- **Durée de conservation de l'équipement après livraison (en jours)** : suppression automatique de l'équipement X jours après sa livraison
 
-      Ils fonctionnent ainsi : `nomdusuivi=#name#` où nomdusuivi est le nom du tag et `#name#` la valeur du tag
-12. Renseignez les paramètres du widget. 3 choix possibles :
-    - Aucun widget (vous recevrez uniquement les notifications)
-    - Un widget par colis
-    - Un widget unique pour l'ensemble des colis
-13. Sauvegardez
+## Paramètres des notifications
+
+Renseignez ces paramètres si vous souhaitez être informé à chaque nouvel évènement sur vos colis.
+
+- Les 2 premières lignes concernent l'envoi des notifications via une commande action de type message
+
+  Option : vous pouvez personnaliser le message en utilisant les tags suivants : `#name#`, `#trackingId#`, `#carrier#`, `#status#`, `#lastState#`, `#date#`, `#time#`, `#location#` et `#url#`
+
+  Vous pouvez tester le bon fonctionnement avec l'envoi d'une notification de test
+- Les 2 dernières lignes concernent l'envoi des notifications via un scénario
+
+  Vous pouvez utiliser les tags suivants : `#name#`, `#object#`, `#trackingId#`, `#carrier#`, `#status#`, `#lastState#`, `#date#`, `#time#`, `#location#` et `#url#`
+
+  Ils fonctionnent ainsi : `nomdusuivi=#name#` où nomdusuivi est le nom du tag et `#name#` la valeur du tag
+
+## Paramètres du widget
+
+4 choix possibles :
+
+- Aucun widget (vous recevrez uniquement les notifications)
+- Un widget par colis
+- Un widget unique pour l'ensemble des colis
+- Un widget par colis + le widget unique
+
+Pensez à **sauvegarder** la configuration.
 
 ![Config parcelTracking](../images/config_parcelTracking.png)
 
@@ -65,16 +83,22 @@ Le plugin s'installe comme n'importe quel autre plugin sur Jeedom, via le Market
 
 # Utilisation
 
-1. Lancer le plugin qui se trouve dans la catégorie **Organisation** du menu **Plugins**
-2. Ajouter un colis, comme n'importe quel équipement sous Jeedom
-3. Indiquer le nom de votre colis puis renseigner le numéro de suivi, le transporteur si vous le connaissez et le paramètre additionnel nécessaire au suivi s'il est obligatoire. La liste des transporteurs provient directement de 17Track et sera mise à jour régulièrement. Si un paramètre additionnel est nécessaire pour le transporteur sélectionné, une note apparaitra pour vous le signaler et vous donner son format attendu
-4. Sauvegarder puis lancez un **enregistrement** afin que le colis soit pris en compte par les API 17Track et assurez-vous du succès de cette action (notification verte)
+1. Lancez le plugin qui se trouve dans la catégorie **Organisation** du menu **Plugins**
+2. Ajoutez un colis, comme n'importe quel équipement sous Jeedom, ou directement depuis les widgets (icône <img src="../images/plus-solid.svg" class="inline-img" width="15" height="15">)
+3. Indiquez le nom de votre colis, son numéro de suivi et, si vous le connaissez, son transporteur. Pour trouver le transporteur, tapez au moins 2 caractères dans le champ de recherche : la liste des transporteurs correspondants s'affiche (une punaise signale les transporteurs demandant un paramètre additionnel)
+4. Si le transporteur demande un code postal et qu'une clé Ship24 est renseignée, le champ **Code postal** apparaît : saisissez le code postal du destinataire
+5. Avant l'enregistrement, la ligne **Suivi** vous indique par quel service le colis sera suivi (17Track ou Ship24) et, pour Ship24, le nombre de colis déjà utilisés ce mois-ci
+6. Sauvegardez puis lancez un **enregistrement** afin que le colis soit pris en compte et assurez-vous du succès de cette action (notification verte). La ligne **Source actuelle** indique ensuite le service qui suit réellement le colis
 
 > **Tip**
 >
-> Si, à l'issue du premier enregistrement **réussi**, vous devez modifier le transporteur et/ou le paramètre additionnel, vous pouvez le faire grâce aux boutons de mise à jour. Attention, il arrive parfois qu'à l'issue d'une mise à jour de l'un des 2 paramètres, les informations de suivi ne remontent pas immédiatement. Patientez 1 à 2 heures. Passé ce délai, il est préférable de supprimer le colis, et de le recréer **avec l'ensemble des paramètres à jour dès le premier enregistrement**
+> Si le transporteur demande un autre paramètre qu'un code postal (4 derniers chiffres du téléphone, date d'expédition, ...), ou si aucune clé Ship24 n'est renseignée, un avertissement s'affiche : le colis est suivi via 17Track et le suivi risque de ne pas aboutir.
 
-![Config parcelTracking](../images/eqt_parcelTracking.png)
+> **Tip**
+>
+> Si, à l'issue du premier enregistrement **réussi**, vous devez modifier le transporteur, vous pouvez le faire grâce au bouton de mise à jour. Si vous ajoutez ou modifiez le code postal, relancez simplement un **enregistrement** : le colis basculera sur Ship24. Attention, il arrive parfois qu'à l'issue d'une mise à jour, les informations de suivi ne remontent pas immédiatement. Patientez 1 à 2 heures. Passé ce délai, il est préférable de supprimer le colis, et de le recréer **avec l'ensemble des paramètres à jour dès le premier enregistrement**
+
+![Eqt parcelTracking](../images/eqt_parcelTracking.png)
 
 # Commandes
 
@@ -88,7 +112,7 @@ Il existe actuellement plusieurs commandes qui sont décrites ci-dessous.
 
 | Commande | Description |
 |---|---|
-| **Statut colis** | 5 états possibles (delivered, transit, pickup, arrived, archive) |
+| **Statut colis** | état du colis : NotFound (introuvable), InfoReceived (pris en charge), InTransit (en transit), OutForDelivery (en livraison), AvailableForPickup (à retirer), DeliveryFailure (échec de livraison), Delivered (livré), Exception, Expired (expiré) |
 | **Transporteur** | nom du transporteur principal |
 | **Origine** | pays d'origine du colis |
 | **Destination** | pays de destination du colis |
@@ -96,6 +120,11 @@ Il existe actuellement plusieurs commandes qui sont décrites ci-dessous.
 | **Dernier évènement** | date et heure du dernier évènement envoyé par le transporteur. Utilisé pour l'envoi des notifications |
 | **Dernier état** | dernier état envoyé par le transporteur. Utilisé pour l'envoi des notifications |
 | **Date de livraison** | uniquement disponible lorsque le colis a été livré |
+| **Source de suivi** | service qui suit le colis : 17track ou ship24 |
+
+> **Tip**
+>
+> Les statuts **InfoReceived** et **OutForDelivery** ne sont fournis que pour les colis suivis via Ship24. Le compte 17Track ne transmet pas ces étapes.
 
 ## Action
 
@@ -107,15 +136,17 @@ Il existe actuellement plusieurs commandes qui sont décrites ci-dessous.
 
 Le plugin inclut 2 widgets personnalisés qui permettent d'afficher l'ensemble des informations des colis. Vous pouvez choisir soit :
 
-- un widget par colis
+- un widget par colis : transporteur, trajet, dates d'expédition et de livraison, étapes et progression, dernier évènement et historique complet
 
 ![widget](../images/widget.png)
 
-- un widget unique pour l'ensemble des colis
+- un widget unique pour l'ensemble des colis, avec des filtres par état (en cours, à retirer, incidents, livrés)
 
 ![widget global](../images/widget_global.png)
 
 - les widgets ci-dessus en parallèle
+
+Sur chaque widget, le logo du service de suivi (17Track ou Ship24) ouvre directement son tableau de bord. Sur le widget unique, ce logo est également affiché sur chaque colis.
 
 Dans tous les cas, vous avez la possibilité de supprimer les colis (icône <img src="../images/trash-solid.svg" class="inline-img" width="15" height="15">) ou d'en ajouter un nouveau (icône <img src="../images/plus-solid.svg" class="inline-img" width="15" height="15">) depuis les widgets directement.
 
@@ -127,11 +158,8 @@ Dans tous les cas, vous avez la possibilité de supprimer les colis (icône <img
 
 ## Automatique
 
-Comme indiqué dans la page de configuration du plugin :
-
-- un CRON est automatiquement créé sur une base quotidienne (à 00h00) pour la suppression automatique des colis
-
-Concernant l'actualisation des colis, le webhook récupère en temps réel les informations transmises par 17Track.
+- Les informations des colis sont actualisées **toutes les 10 minutes**
+- Un CRON quotidien archive les colis livrés depuis 15 jours (17Track et Ship24), supprime les colis selon la durée de conservation configurée, et met à jour les listes de transporteurs et les compteurs 17Track et Ship24
 
 ## Manuel
 
@@ -139,7 +167,7 @@ Vous pouvez à tout moment utiliser la commande **Rafraichir** afin d'actualiser
 
 # Roadmap & support
 
-Ce plugin évoluera au fil du temps en fonction de vos demandes et des possibilités des API 17Track.
+Ce plugin évoluera au fil du temps en fonction de vos demandes et des possibilités des API 17Track et Ship24.
 
 > **Tip**
 >
