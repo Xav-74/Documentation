@@ -12,6 +12,24 @@ pluginId: parcelTracking
 **Note**: If an update is not listed here, it is because it contains only minor changes of the type documentation updates or minor bug fixes.
 
 
+# 2026-12-12 [+]
+
+Release of the latest beta versions as stable versions
+
+
+# 2026-12-12 [~]
+
+What's New:
+ - Tracking via Ship24 (optional; free Tracking API: 10 packages per month) for carriers that require a ZIP code (Mondial Relay, Colis Privé, etc.)
+ - New "Tracking Source" command (17track / ship24)
+ - New widget design
+ - Optimizing and standardizing the code to accommodate future additions of new API sources
+
+> **Please note**
+>
+> Be sure to set up your Ship24 account on the plugin's configuration page!
+
+
 # 2026-10-18 [~]
 
 What's New:
