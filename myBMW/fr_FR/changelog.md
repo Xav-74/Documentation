@@ -14,7 +14,7 @@ pluginId: myBMW
 
 # 2026-12-12 [+]
 
-Passage en stable de la version beta 2026-12-12
+Passage en stable de la version beta 2026-12-05
 
 
 # 2026-12-05 [~]
