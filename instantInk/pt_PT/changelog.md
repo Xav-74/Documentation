@@ -12,6 +12,12 @@ pluginId: instantInk
 **Nota**: caso uma atualização não conste desta lista, isso significa que se trata apenas de alterações menores, como atualizações na documentação ou correções de pequenos erros.
 
 
+# 2026-12-13 [+]
+
+Novidades:
+ - Novo design do widget
+
+
 # 2026-09-21 [+]
 
 Passagem para a versão estável da versão beta 28/08/2026 - Primeira versão estável do plugin!
