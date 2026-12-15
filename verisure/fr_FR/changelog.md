@@ -11,6 +11,14 @@ pluginId: verisure
 
 **Remarque** : en cas de mise à jour non listée ici, c'est que celle-ci ne comporte que des changements mineurs du type documentation ou corrections de bugs mineurs.
 
+# 2026-12-15 [~]
+
+Nouveautés :
+ - Ajout de la commande info lastUpdate (type 1, 2 & 3)
+ - Ajout de la commande info lastEvents (type 1, 2 & 3)
+ - Nouveau design des widgets (type 1, 2 & 3)
+ - Suppression du fichier stateDevices.json et passage de l'état des modules directement par la fonction setDevcieAttribute() (Type 2)
+
 # 2026-12-05 [+]
 
 Nouveautés :
