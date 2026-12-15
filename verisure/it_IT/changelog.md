@@ -11,6 +11,14 @@ pluginId: verisure
 
 **Nota**: se un aggiornamento non è elencato qui, significa che comporta solo modifiche minori, come aggiornamenti alla documentazione o correzioni di bug minori.
 
+# 2026-12-15 [~]
+
+Novità:
+ - Aggiunta del comando info lastUpdate (tipo 1, 2 e 3)
+ - Aggiunta del comando info lastEvents (tipo 1, 2 e 3)
+ - Nuovo design dei widget (tipo 1, 2 e 3)
+ - Eliminazione del file stateDevices.json e impostazione dello stato dei moduli direttamente tramite la funzione setDeviceAttribute() (Tipo 2)
+
 # 2026-12-05 [+]
 
 Novità:

@@ -11,6 +11,14 @@ pluginId: verisure
 
 **Note**: If an update is not listed here, it is because it contains only minor changes of the type documentation updates or minor bug fixes.
 
+# 2026-12-15 [~]
+
+What's New:
+ - Added the "info lastUpdate" command (types 1, 2, and 3)
+ - Added the "info lastEvents" command (types 1, 2, and 3)
+ - New widget designs (types 1, 2, and 3)
+ - Delete the stateDevices.json file and set the module status directly using the setDeviceAttribute() function (type 2)
+
 # 2026-12-05 [+]
 
 What's New:
