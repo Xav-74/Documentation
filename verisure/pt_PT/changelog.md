@@ -11,6 +11,11 @@ pluginId: verisure
 
 **Nota**: caso uma atualização não conste desta lista, isso significa que se trata apenas de alterações menores, como atualizações na documentação ou correções de pequenos erros.
 
+# 2026-12-18 [~]
+
+Novidades:
+ - Novo design dos widgets para dispositivos móveis (tipo 1, 2 e 3)
+
 # 2026-12-15 [~]
 
 Novidades:
