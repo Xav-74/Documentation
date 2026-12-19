@@ -12,6 +12,12 @@ pluginId: instantInk
 **Nota**: se un aggiornamento non è elencato qui, significa che comporta solo modifiche minori, come aggiornamenti alla documentazione o correzioni di bug minori.
 
 
+# 2026-12-19 [+]
+
+Novità:
+ - Modifiche minime al widget
+
+
 # 2026-12-13 [+]
 
 Novità:
