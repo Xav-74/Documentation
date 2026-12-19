@@ -12,6 +12,18 @@ pluginId: parcelTracking
 **Remarque** : en cas de mise à jour non listée ici, c'est que celle-ci ne comporte que des changements mineurs du type documentation ou corrections de bugs mineurs.
 
 
+# 2026-12-19 [+]
+
+Nouveautés :
+ - Affichage du widget global sur la page des équipements
+ - Ajustements minimes des widgets 
+
+Corrections :
+ - Widget global : mis à jour après chaque rafraîchissement d'un colis (bouton du widget et rafraîchissement automatique)
+ - Le widget global pouvait rester masqué lorsqu'aucun colis n'était suivi : l'affichage choisi dans la configuration du plugin est désormais appliqué dès son enregistrement et à la mise à jour du plugin
+ - Ajout d'un colis depuis le dashboard : la fenêtre se ferme dès l'enregistrement, un message indique l'avancement, plus de doublon possible en cas de double clic
+
+
 # 2026-12-12 [+]
 
 Passage en stable des dernières versions beta
