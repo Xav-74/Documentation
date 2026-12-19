@@ -12,6 +12,18 @@ pluginId: parcelTracking
 **Nota**: se un aggiornamento non è elencato qui, significa che comporta solo modifiche minori, come aggiornamenti alla documentazione o correzioni di bug minori.
 
 
+# 2026-12-19 [+]
+
+Novità:
+ - Visualizzazione del widget globale nella pagina delle apparecchiature
+ - Modifiche minime ai widget
+
+Correzioni:
+ - Widget globale: aggiornato dopo ogni aggiornamento dello stato di un pacco (pulsante del widget e aggiornamento automatico)
+ - Il widget globale poteva rimanere nascosto quando non c'erano pacchi in tracciamento: l'impostazione selezionata nella configurazione del plugin viene ora applicata non appena viene salvata e al momento dell'aggiornamento del plugin
+ - Aggiunta di un pacco dalla dashboard: la finestra si chiude non appena viene salvato, un messaggio indica lo stato di avanzamento, non è più possibile creare duplicati in caso di doppio clic
+
+
 # 2026-12-12 [+]
 
 Passaggio alla versione stabile delle ultime versioni beta

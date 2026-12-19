@@ -12,6 +12,18 @@ pluginId: parcelTracking
 **Note**: If an update is not listed here, it is because it contains only minor changes of the type documentation updates or minor bug fixes.
 
 
+# 2026-12-19 [+]
+
+What's New:
+ - Displaying the global widget on the equipment page
+ - Minor adjustments to widgets
+
+Corrections:
+ - Global widget: updated after each package refresh (widget button and automatic refresh)
+ - The global widget could remain hidden when no packages were being tracked: the display option selected in the plugin settings is now applied as soon as it is saved and when the plugin is updated
+ - Adding a package from the dashboard: the window closes as soon as the package is saved; a message indicates the progress; double-clicking no longer creates duplicate entries
+
+
 # 2026-12-12 [+]
 
 Release of the latest beta versions as stable versions

@@ -12,6 +12,18 @@ pluginId: parcelTracking
 **Nota**: si una actualización no aparece en esta lista, es porque solo incluye cambios menores, como modificaciones en la documentación o correcciones de errores menores.
 
 
+# 2026-12-19 [+]
+
+Novedades:
+ - Visualización del widget global en la página de equipos
+ - Pequeños ajustes en los widgets
+
+Correcciones:
+ - Widget global: se actualiza cada vez que se actualiza el estado de un paquete (botón del widget y actualización automática)
+ - El widget global podía permanecer oculto cuando no se estaba realizando el seguimiento de ningún paquete: ahora, la configuración de visualización seleccionada en la configuración del complemento se aplica desde el momento en que se guarda y cada vez que se actualiza el complemento
+ - Añadir un paquete desde el panel de control: la ventana se cierra en cuanto se guarda, un mensaje indica el estado del proceso y ya no es posible crear duplicados al hacer doble clic.
+
+
 # 2026-12-12 [+]
 
 Las últimas versiones beta pasan a ser estables
