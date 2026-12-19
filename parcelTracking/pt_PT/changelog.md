@@ -12,6 +12,18 @@ pluginId: parcelTracking
 **Nota**: caso uma atualização não conste desta lista, isso significa que se trata apenas de alterações menores, como atualizações na documentação ou correções de pequenos erros.
 
 
+# 2026-12-19 [+]
+
+Novidades:
+ - Exibição do widget global na página dos equipamentos
+ - Pequenos ajustes nos widgets
+
+Correções:
+ - Widget global: atualizado após cada atualização de um pacote (botão do widget e atualização automática)
+ - O widget global podia permanecer oculto quando não havia nenhuma encomenda a ser acompanhada: a apresentação selecionada na configuração do plugin é agora aplicada assim que esta é guardada e quando o plugin é atualizado
+ - Adicionar uma encomenda a partir do painel de controlo: a janela fecha-se assim que o registo é concluído, uma mensagem indica o estado do processo e já não é possível criar duplicados ao clicar duas vezes
+
+
 # 2026-12-12 [+]
 
 Transição das últimas versões beta para a versão estável
