@@ -91,6 +91,7 @@
     "Ajoutez un colis, comme n'importe quel équipement sous Jeedom, ou directement depuis les widgets (icône <img src=\"../images/plus-solid.svg\" class=\"inline-img\" width=\"15\" height=\"15\">)": "Add a package, just like any other device in Jeedom, or directly from the widgets (icon <img src=\"../images/plus-solid.svg\" class=\"inline-img\" width=\"15\" height=\"15\">)",
     "Ajustement de la vue véhicule (vue de profil 3/4 pour tous les véhicules - nécessite une nouvelle synchro et un vidage du cache)": "Vehicle view adjustment (3/4-profile view for all vehicles—requires a resync and clearing the cache)",
     "Ajustements minimes des widgets": "Minor adjustments to widgets",
+    "Ajustements minimes du widget": "Minor adjustments to the widget",
     "Alarme type 1 & 3 : Correctif suite aux modifications des API Verisure et l'apparition de l'erreur \"Required request header 'x-installationNumber' not present\"": "Alarm Types 1 & 3: Fix following changes to the Verisure APIs and the appearance of the error \"Required request header 'x-installationNumber' not present\"",
     "Alarme type 1 : Correction d'un bug de la fonction GetPictures suite à la modification des API": "Type 1 Alert: Fixed a bug in the GetPictures function following changes to the APIs",
     "Alarme type 2 : Bascule automatique sur le serveur secondaire si le primaire est down mais accepte quand même le login": "Alarm Type 2: Automatically switches to the secondary server if the primary is down, but still accepts logins",
