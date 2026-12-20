@@ -12,6 +12,12 @@ pluginId: myBMW
 **Hinweis**: Wenn ein Update hier nicht aufgeführt ist, bedeutet dies, dass es sich lediglich um geringfügige Änderungen handelt, wie z. B. Anpassungen in der Dokumentation oder die Behebung kleinerer Fehler.
 
 
+# 2026-12-20 [+]
+
+Neuheiten:
+ - Geringfügige Anpassungen am Widget
+
+
 # 2026-12-12 [+]
 
 Umstellung der Beta-Version auf die stabile Version am 05.12.2026
