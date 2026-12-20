@@ -12,6 +12,12 @@ pluginId: myBMW
 **Nota**: caso uma atualização não conste desta lista, isso significa que se trata apenas de alterações menores, como atualizações na documentação ou correções de pequenos erros.
 
 
+# 2026-12-20 [+]
+
+Novidades:
+ - Pequenos ajustes no widget
+
+
 # 2026-12-12 [+]
 
 Passagem da versão beta para a versão estável em 5 de dezembro de 2026

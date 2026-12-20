@@ -12,6 +12,12 @@ pluginId: myBMW
 **Note**: If an update is not listed here, it is because it contains only minor changes of the type documentation updates or minor bug fixes.
 
 
+# 2026-12-20 [+]
+
+What's New:
+ - Minor adjustments to the widget
+
+
 # 2026-12-12 [+]
 
 Release of the stable version from beta on December 5, 2026
