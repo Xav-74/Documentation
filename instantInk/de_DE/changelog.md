@@ -12,7 +12,7 @@ pluginId: instantInk
 **Hinweis**: Wenn ein Update hier nicht aufgeführt ist, bedeutet dies, dass es sich lediglich um geringfügige Änderungen handelt, wie z. B. Anpassungen in der Dokumentation oder die Behebung kleinerer Fehler.
 
 
-# 2026-12-19 [+]
+# 2026-12-22 [+]
 
 Korrekturen:
  - Widget: Fehler beim Aufruf von getHistory
