@@ -14,6 +14,12 @@ pluginId: instantInk
 
 # 2026-12-19 [+]
 
+Corrections :
+ - Widget : erreur commande getHistory 
+
+
+# 2026-12-19 [+]
+
 Nouveautés :
  - Ajustements minimes du widget 
 
