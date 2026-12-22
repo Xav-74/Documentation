@@ -565,6 +565,7 @@
     "Vous pouvez à tout moment utiliser la commande **Rafraichir** ou la commande **Obtenir historique** afin d'actualiser les informations du forfait et de l'imprimante.": "Puede utilizar en cualquier momento el comando **Actualizar** o el comando **Obtener historial** para actualizar la información del plan y de la impresora.",
     "Voyants huile, freins, pneus, lave-glace et statut véhicule alimentés par les messages Check Control de BMW : orange ou rouge selon la gravité, retour au gris quand le message disparaît, détail des messages au survol": "Indicadores de aceite, frenos, neumáticos, líquido limpiaparabrisas y estado del vehículo, alimentados por los mensajes «Check Control» de BMW: naranja o rojo según la gravedad; vuelven a gris cuando desaparece el mensaje; detalles de los mensajes al pasar el cursor por encima.",
     "Vérifiez que l'état de la connexion est bien à **\"ready\"**": "Comprueba que el estado de la conexión sea **«ready»**.",
+    "Widget : erreur commande getHistory": "Widget: error en la orden getHistory",
     "Widget dédié pour les robots \"Spino\"": "Widget específico para los robots «Spino»",
     "Widget global : mis à jour après chaque rafraîchissement d'un colis (bouton du widget et rafraîchissement automatique)": "Widget global: se actualiza cada vez que se actualiza el estado de un paquete (botón del widget y actualización automática)",
     "Widget myBMW": "Widget myBMW",
